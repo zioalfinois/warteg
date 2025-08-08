@@ -1,0 +1,97 @@
+/* Reset dan style dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fffbe7;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background-color: #ff9800;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  align-items:center;
+  justify-content:space-betwenn
+}
+
+header h1 {
+  font-size: 2.2em;
+}
+
+/* Intro */
+.intro {
+  margin-top: 25px;
+}
+
+/* Tabel menu */
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  background-color: #fff3cd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-table th, .menu-table td {
+  padding: 15px;
+  text-align: left;
+}
+
+.menu-table thead {
+  background-color: #ffe082;
+  font-size: 1.1em;
+}
+
+.menu-table tbody tr:nth-child(even) {
+  background-color: #fff9c4;
+}
+
+/* Gambar menu */
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.images img {
+  width: 220px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .menu-table th, .menu-table td {
+    padding: 10px;
+    font-size: 0.9em;
+  }
+
+  .images img {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
